@@ -1,0 +1,11 @@
+// cl-regex-dfa-state-stage-5410: Test Suite
+import "../rds_5410.zk"
+
+fn test_run():
+    res := dfa_step_5410(2, 97) // 'a'
+    let exp: int = ((2 * 31 + 97 * 17) ^ (37870)) & 16383
+    if res != exp: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-regex-dfa-state-stage-5410!")

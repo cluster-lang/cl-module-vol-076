@@ -1,0 +1,11 @@
+// cl-regex-dfa-state-stage-3913: Test Suite
+import "../rds_3913.zk"
+
+fn test_run():
+    res := dfa_step_3913(2, 97) // 'a'
+    let exp: int = ((2 * 31 + 97 * 17) ^ (27391)) & 16383
+    if res != exp: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-regex-dfa-state-stage-3913!")

@@ -1,0 +1,11 @@
+// cl-regex-dfa-state-stage-4982: Test Suite
+import "../rds_4982.zk"
+
+fn test_run():
+    res := dfa_step_4982(2, 97) // 'a'
+    let exp: int = ((2 * 31 + 97 * 17) ^ (34874)) & 16383
+    if res != exp: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-regex-dfa-state-stage-4982!")

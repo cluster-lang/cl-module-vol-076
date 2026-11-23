@@ -1,0 +1,6 @@
+// cl-regex-dfa-state-stage-5499
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn dfa_step_5499(state: int, ch: int) -> int:
+    return ((state * 31 + ch * 17) ^ 38493) & 16383
